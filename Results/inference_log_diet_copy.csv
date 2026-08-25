@@ -1,0 +1,6 @@
+timestamp,frame_id,prediction,confidence,people_detected,latency_ms,fps,image_path
+2026-08-20_06-25-00-126036,30,person,0.8857,3,388.902,2.571,results/images/frame_30_2026-08-20_06-25-00-126036.jpg
+2026-08-20_06-25-11-830310,60,person,0.9118,3,359.742,2.78,results/images/frame_60_2026-08-20_06-25-11-830310.jpg
+2026-08-20_06-25-23-866508,90,person,0.7976,3,444.262,2.251,results/images/frame_90_2026-08-20_06-25-23-866508.jpg
+2026-08-20_06-25-36-183501,120,person,0.9741,1,336.758,2.969,results/images/frame_120_2026-08-20_06-25-36-183501.jpg
+2026-08-20_06-25-49-175090,150,no_person,0.0,0,321.665,3.109,results/images/frame_150_2026-08-20_06-25-49-175090.jpg

@@ -1,0 +1,11 @@
+# Coral environment
+pycoral~=2.0
+numpy==1.23.5
+opencv-python==4.8.1.78
+tflite-runtime==2.5.0.post1
+
+# YOLOS comparison
+torch
+torchvision
+transformers
+Pillow
