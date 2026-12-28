@@ -1,0 +1,5 @@
+coral-env/
+__pycache__/
+results_deit/
+results/images/
+*.tflite

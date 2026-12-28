@@ -170,18 +170,16 @@ See [`models/README.md`](models/README.md).
 
 ## Results
 
-The repository includes the supplied inference CSV logs. Runtime outputs can include annotated images and additional CSV files.
+Measured on 20 Aug 2026 on a Windows laptop with a Coral USB Accelerator. The raw logs are in `results/`.
 
-For meaningful model comparison, record:
+| Model | Runs on | Log file | Samples | Mean latency | Range |
+|---|---|---|---|---|---|
+| DeiT spatial extractor | Edge TPU | `inference_log_deit.csv` | 16 clips | 59.4 ms per frame | 58.1-60.2 ms |
+| DeiT temporal model | Edge TPU | `inference_log_deit.csv` | 16 clips | 27.3 ms per clip | 21.7-35.9 ms |
+| DeiT, whole 16-frame clip | Edge TPU | `inference_log_deit.csv` | 16 clips | 977 ms per clip | 952-997 ms |
+| YOLOS-Tiny | CPU | `inference_log_yolos.csv` | 5 frames | 370 ms per frame (2.7 FPS) | 322-444 ms |
 
-- average latency
-- min/max latency
-- FPS
-- confidence
-- accuracy
-- model size
-- execution device
-- CPU/GPU/Edge TPU usage
+Accuracy was not measured: the webcam clips have no ground-truth labels.
 
 ## Environment separation
 
@@ -207,7 +205,6 @@ Python 3.9 / coral-env
 **Coral DeiT inference:** Included  
 **YOLOS comparison:** Included  
 **Result logging:** Included  
-**Professional repository structure:** Complete
 
 ## Documentation
 
